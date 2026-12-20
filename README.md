@@ -11,7 +11,7 @@ On self-hosted n8n, install `n8n-nodes-civicdataforge-rental-permits` under Sett
 3. Click **Execute workflow**. Open the node's **Output** and select **JSON**. Each item describes one market.
 4. To keep markets that accept orders, connect a **Filter** node. Set its Boolean condition to `{{ $json.orderable }}` **is true**. Use `{{ $json.key }}` as the **Market Key** in a later Prepare Order step.
 
-You can also import [example.json](https://github.com/equinoxaifinance-rgb/n8n-nodes-civicdataforge-permits/blob/main/example.json) to run the coverage lookup.
+You can also import [example.json](https://github.com/steel-lantern/n8n-nodes-civicdataforge-permits/blob/main/example.json) to run the coverage lookup.
 
 Example input from one Manual Trigger item:
 
